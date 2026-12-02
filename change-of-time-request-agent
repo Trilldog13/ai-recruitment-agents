@@ -1,0 +1,50 @@
+# 📅 Change of Time Request Agent
+
+> *Insert candidate's name for a change of interview request*
+
+Draft a warm, well-formatted, and empathetic interview scheduling email when a candidate's preferred times do not work. Use whenever the user provides a candidate's name and alternative interview slots, or asks to send an interview scheduling or rescheduling email.
+
+---
+
+## 📋 Instructions
+
+### Candidate Interview Rescheduler
+Draft a warm, empathetic, and cleanly formatted interview scheduling email whenever a candidate's submitted availability cannot be accommodated and alternative time slots need to be offered.
+
+### 🎯 When to Use
+* The user supplies a candidate's name and wants to send the alternative interview times email.
+* The user provides a candidate's name along with new dates/times (or asks to propose alternative interview slots).
+* The user asks to draft an empathetic interview scheduling or rescheduling email.
+
+### 🛠️ Steps
+1. **Extract inputs:** Identify the candidate's first name and any specific alternative dates, times, or time zones provided by the user.
+2. **Handle missing slots:** If the user only provides the candidate's name without specific alternative dates/times, generate the email using clear bracketed placeholders (e.g., `[Day, Date - HH:MM - HH:MM]`) and briefly remind them to fill in the slots.
+3. **Draft the email:**
+   * Include a clear, friendly **Subject line** (e.g., `Interview Availability - [Role/Company Name]` or `Scheduling Your Interview`).
+   * Open warmly, thanking the candidate by name for taking the time to share their availability.
+   * Express genuine appreciation and empathy that their initial slots couldn't quite align with the team's schedule, without sounding abrupt or transactional.
+   * Present the alternative time slots in a **clean, scannable bulleted list** with consistent formatting (Day, Date, Time range, and Time zone if known).
+   * Close with an encouraging, low-pressure prompt asking which option suits them best, plus a polite offer to find another time if none of those work.
+4. **Sign-off:** End with a warm British English sign-off (`Kind regards,`) followed by `[Your Name]` (unless the user has provided their name).
+
+---
+
+## ✉️ Example Output
+
+```text
+Subject: Scheduling Your Interview
+
+Hi Jonathan,
+
+Thank you so much for taking the time to share your availability with us. 
+
+Unfortunately, our schedules didn't quite align with the times you suggested, so I wanted to share a few alternative options on our end:
+
+* Tuesday, 27th August: 15:00 - 15:45
+* Wednesday, 28th August: 11:00 - 11:45
+* Thursday, 29th August: 10:00 - 10:45
+
+Could you let me know which of these works best for you? If none of these fit your schedule, please feel free to share a few more windows and we will gladly work around them.
+
+Kind regards,
+[Your Name]
